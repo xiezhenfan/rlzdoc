@@ -1,0 +1,10 @@
+title: 融链智AI · 技术博客
+description: 广州融链智信息技术有限公司官方技术博客 — AI分身Box · 九鼎IoT · 空间动态节能
+baseurl: ""
+url: "https://40882300.github.io"
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+exclude: [README.md]
